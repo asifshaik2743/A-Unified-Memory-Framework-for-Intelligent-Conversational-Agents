@@ -1,0 +1,14 @@
+requests==2.32.3
+chromadb==0.5.5
+sentence-transformers==3.0.1
+faiss-cpu==1.8.0
+networkx==3.3
+spacy==3.7.6
+gradio==4.42.0
+pyvis==0.3.2
+matplotlib==3.9.2
+pandas==2.2.2
+pymupdf==1.24.9
+textblob==0.18.0
+numpy==1.26.4
+pillow==10.4.0
